@@ -1,0 +1,13 @@
+[server]
+maxUploadSize = 500
+enableXsrfProtection = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+backgroundColor = "#06091A"
+secondaryBackgroundColor = "#0B1120"
+primaryColor = "#7C3AED"
+textColor = "#E2E8F0"
